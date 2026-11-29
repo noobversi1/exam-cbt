@@ -1,0 +1,9 @@
+{
+    "name": "exam/cbt-multi-soal",
+    "description": "Aplikasi Ujian CBT Multi-Tipe Soal & Leger Raport Excel/PDF",
+    "require": {
+        "php": ">=8.0",
+        "phpoffice/phpspreadsheet": "^2.1",
+        "dompdf/dompdf": "^3.0"
+    }
+}
